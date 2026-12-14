@@ -1,3 +1,45 @@
 {
-  "cleanUrls": true
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "",
+  "outputDirectory": "public",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "expresspdf.in"
+        }
+      ],
+      "destination": "https://www.expresspdf.in/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/merge_pdf",
+      "destination": "/merge",
+      "permanent": true
+    },
+    {
+      "source": "/merge_pdf.html",
+      "destination": "/merge",
+      "permanent": true
+    },
+    {
+      "source": "/image-to-pdf",
+      "destination": "/images-to-pdf",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/:page(merge|split|compress|compress-image|pdf-to-jpg|images-to-pdf|rearrange|reverse|page-numbers|watermark|unlock|protect|contact|privacy|terms|faq|academy)",
+      "destination": "/:page.html"
+    },
+    {
+      "source": "/academy/:slug(compress-pdf-for-upload|save-selected-pdf-pages|combine-photos-into-one-pdf|save-pdf-as-jpg|keep-compressed-pdf-readable|reduce-scanned-pdf-size|combine-pdfs-and-photos|fix-pdf-page-order|blank-pages-after-merging|pdf-upload-failed)",
+      "destination": "/academy/:slug.html"
+    }
+  ],
+  "installCommand": "",
+  "framework": null
 }
