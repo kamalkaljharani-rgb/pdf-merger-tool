@@ -26,6 +26,11 @@
       "permanent": true
     },
     {
+      "source": "/rearrange",
+      "destination": "/organize-pdf",
+      "statusCode": 301
+    },
+    {
       "source": "/merge_pdf",
       "destination": "/merge",
       "permanent": true
@@ -43,7 +48,7 @@
   ],
   "rewrites": [
     {
-      "source": "/:page(merge|split|compress|compress-image|pdf-to-jpg|images-to-pdf|rearrange|reverse|page-numbers|watermark|unlock|protect|contact|privacy|terms|faq|academy)",
+      "source": "/:page(merge|split|compress|compress-image|pdf-to-jpg|images-to-pdf|organize-pdf|reverse|page-numbers|watermark|unlock|protect|contact|privacy|terms|faq|academy)",
       "destination": "/:page.html"
     },
     {
